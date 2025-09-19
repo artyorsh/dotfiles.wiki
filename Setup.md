@@ -16,6 +16,12 @@
 Plugins are installable with `git clone {plugin_repo} $HOME/.oh-my-zsh/custom/plugins/{plugin_name}`.
 They also should be listed in .zshrc (so check if the above list is in sync with the file).
 
+## Config files
+
+- `ln -s ~/repositories/dotfiles/.vimrc ~/.vimrc`
+- `ln -s ~/repositories/dotfiles/.gitconfig ~/.gitconfig`
+- `ln -s ~/repositories/dotfiles/.gitignore_global ~/.gitignore_global`
+
 ## GitHub CLI
 
 See [gh environment](https://cli.github.com/manual/gh_help_environment).
@@ -23,11 +29,6 @@ See [gh environment](https://cli.github.com/manual/gh_help_environment).
 - `mkdir -p ~/.config/gh`
 - `ln -s ~/repositories/dotfiles/gh_config.yml ~/.config/gh/config.yml`
 - `gh auth login`
-
-## Config files
-
-- `ln -s ~/repositories/dotfiles/.gitconfig ~/.gitconfig`
-- `ln -s ~/repositories/dotfiles/.gitignore_global ~/.gitignore_global`
 
 ## Apps
 
