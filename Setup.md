@@ -9,11 +9,12 @@
 - Follow the [Install instructions](https://ohmyz.sh/#install)
 - Symlink the .zshrc `ln -sf ~/repositories/dotfiles/.zshrc ~/.zshrc`
 - Plugins:
- - [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode)
- - [zsh-autocomplete](https://github.com/marlonrichert/zsh-autocomplete)
- - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
+  - [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode)
+  - [zsh-autocomplete](https://github.com/marlonrichert/zsh-autocomplete)
+  - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 
-Plugins are installable with `git clone {plugin_repo} $HOME/.oh-my-zsh/custom/plugins/{plugin_name}`. They also should be listed in .zshrc (so check if the above list is in sync with the file).
+Plugins are installable with `git clone {plugin_repo} $HOME/.oh-my-zsh/custom/plugins/{plugin_name}`.
+They also should be listed in .zshrc (so check if the above list is in sync with the file).
 
 ## GitHub CLI
 
