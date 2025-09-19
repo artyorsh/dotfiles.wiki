@@ -4,9 +4,9 @@
 - Symlink the .zprofile `ln -s ~/repositories/dotfiles/.zprofile ~/.zprofile`
 - Install Command Line Tools `sudo xcode-select --install`
 
-## Shell (OhMyZSH)
+## Shell
 
-- Follow the [Install instructions](https://ohmyz.sh/#install)
+- [Install OhMyZSH](https://ohmyz.sh/#install)
 - Symlink the .zshrc `ln -sf ~/repositories/dotfiles/.zshrc ~/.zshrc`
 - Plugins:
   - [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode)
