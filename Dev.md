@@ -21,3 +21,5 @@
 - `g clone git@github.com:artyorsh/expo-template ~/repositories/expo-template`
 - `cd ~/repositories/expo-template`
 - Follow the setup instructions and run the build.
+  - `cd android && ./gradlew assembleDebug`
+  - `open ios/expotemplate.xcworkspace` > `⌘ + R`
