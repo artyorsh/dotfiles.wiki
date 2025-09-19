@@ -27,7 +27,7 @@ They also should be listed in .zshrc (so check if the above list is in sync with
 See [gh environment](https://cli.github.com/manual/gh_help_environment).
 
 - `mkdir -p ~/.config/gh`
-- `ln -s ~/repositories/dotfiles/gh_config.yml ~/.config/gh/config.yml`
+- `ln -s ~/repositories/dotfiles/.config/gh/config.yml ~/.config/gh/config.yml`
 - `gh auth login`
 
 ## Apps
