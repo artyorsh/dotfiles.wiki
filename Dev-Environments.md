@@ -1,3 +1,7 @@
+## Zed
+
+- `ln -s ~/repositories/dotfiles/.config/zed/settings.json ~/.config/zed/settings.json`
+
 ## React Native
 
 [See instructions](https://reactnative.dev/docs/set-up-your-environment).
