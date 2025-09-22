@@ -27,3 +27,9 @@
 - Follow the setup instructions and run the build.
   - `cd android && ./gradlew assembleDebug`
   - `open ios/expotemplate.xcworkspace` > `⌘ + R`
+
+## *
+
+### Settings
+
+- Docker Desktop > Settings > Update > Automatically check for updates (No)
