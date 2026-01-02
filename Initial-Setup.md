@@ -30,6 +30,14 @@ See [gh environment](https://cli.github.com/manual/gh_help_environment).
 - `ln -s ~/repositories/dotfiles/.config/gh/config.yml ~/.config/gh/config.yml`
 - `gh auth login`
 
+## GitLab CLI
+
+See [glab environment](https://docs.gitlab.com/cli/config/edit/).
+
+- `mkdir -p ~/Library/Application\ Support/glab-cli`
+- `ln -s ~/repositories/dotfiles/glab-cli/config.yml ~/Library/Application\ Support/glab-cli/config.yml`
+- `glab auth login`
+
 ## Apps
 
 - `ln -s ~/repositories/dotfiles/Brewfile ~/Brewfile`
